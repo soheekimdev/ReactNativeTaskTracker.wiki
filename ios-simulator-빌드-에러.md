@@ -1,0 +1,5 @@
+- `npx react-native run-ios`
+- [CocoaPods 설치 및 Pod 설치](https://blog.yagom.net/534/)
+- [React Native- Failed to build iOS project. We ran "xcodebuild" command but it exited with error code 65.](https://velog.io/@dongha1992/React-Native-Failed-to-build-iOS-project.-We-ran-xcodebuild-command-but-it-exited-with-error-code-65)
+- [프로젝트에서 Cocoapod 문제 발생시 제거하고 다시 pod을 설치하는 방법](https://shoveller.tistory.com/4)
+- [[iOS] Multiple commands produce ... Error 처리](https://xodhks0113.blogspot.com/2019/11/ios-multiple-commands-produce-error.html)
